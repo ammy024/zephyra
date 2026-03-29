@@ -1,0 +1,377 @@
+.box1{
+    border: 1px solid black;
+    width: 120px;
+}
+.box2{
+    border: 3px solid black;
+    margin: 5px;
+}
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+.box3{
+    border: 1px dotted black;
+    margin: 5px;
+    text-align: center;
+}
+.text1{
+    color: rgb(56, 199, 255);
+}
+body{   
+    padding: 0;
+    margin: 0;
+}
+.nav-list{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+
+.nav-list li{
+    list-style: none;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    
+    padding: 10px 0px;
+    box-shadow: 5px 5px 5px 2px  rgb(199, 199, 199);
+}
+.nav-action-item input{
+    height: 30px;
+    width: 300px;
+    text-align: center;
+    border-radius: 10px;
+}
+a{
+    text-decoration: none;
+}
+.about-container{
+    border: 1px solid black; 
+    background: linear-gradient(rgb(138, 83, 46), rgb(248, 244, 244));
+    height: 110vh;
+    border-radius: 5px;
+    justify-content: center;
+    margin: 30px;
+    display: flex ;
+    justify-content: space-evenly;
+    box-shadow: 2px 4px 3px 6px rgb(194, 190, 190);
+}
+
+.brand-box1{
+    /* border: 1px solid black; */
+    border-radius: 30px;
+    height: 400px;
+    width: fit-content;
+    margin-top: 250px;
+    box-shadow: -10px 12px 14px 9px rgb(119, 98, 27);
+    transition: 1s ease;
+    margin-left: 30px;
+}
+.brand-box1 img{
+    height: 400px;
+    border-radius: 30px;
+    /* transform: translateX(-30px plum ); */
+}
+.brand-box1 :hover{
+    transform: translatey(-30px plum );
+    transition: 1s ease;
+}
+.brand-header{
+    /* border: 1px solid black; */
+    width: 45%;
+    height: 70vh;
+    justify-content: center;
+    text-align: center;
+    margin: 40px;
+}
+.brand-header h1{
+    justify-content: center;
+    color: rgb(34, 7, 85);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+.brand-header p{
+    font-size: smaller;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(160, 155, 155);
+    margin-bottom: 30px;
+
+}
+.brand-header button{
+    padding: 10px;
+    width: 120px;
+    background-color: rgb(196, 159, 218);
+    color: white;
+    border-radius: 30px;
+    /* justify-content: center; */
+    margin-top: 10px;
+    border-style: none;
+    cursor: pointer;
+    box-shadow: 2px 5px 5px 2px rgb(194, 189, 189);
+    transition: 1s ease;
+} 
+ .brand-header button:hover{
+    transition: 1s ease;
+    background-color: rgb(84, 9, 114);
+    transform: translateX(-20px);
+} 
+.brand-header h3{
+    margin-top: 120px;
+    color: rgb(18, 102, 102);
+    /* justify-content: center; */
+} 
+.brand-header a{
+    text-decoration: none;
+    color: white;
+    
+}
+.brand-header span{
+    /* margin-top: -40px; */
+    color: palevioletred;
+}
+.brand-box{
+     border-radius: 30px;
+    height: 350px;
+    margin: 30px;
+    /* width: 20px; */
+    /* margin-top: 200px; */
+    box-shadow: 10px 12px 14px 9px rgb(119, 98, 27);
+    transition: 1s ease;
+}
+.brand-box img{
+    height: 350px;
+    border-radius: 30px;
+}
+.brand-box :hover{
+    transition: 1s ease;
+    transform: translateY(-20px);
+}
+.brand-container-list{
+    justify-content: space-evenly;
+    color: #d65180;
+    
+
+}
+.brand-container-list i{
+    justify-content: space-evenly;
+    color: #72062c;
+}
+.brand-container{
+    border: 1px solid black;
+    height: 210vh;
+    margin: 20px;
+    border-radius: 10px;
+    /* text-align: center; */
+    background: linear-gradient(rgb(17, 187, 173), white);
+}
+.brand-container h1{
+    text-align: center;
+    color: rgb(100, 62, 47);
+    
+}
+.brand-product-container2{
+    /* border: 1px solid black; */
+    display: flex;
+    height: 430px;
+    justify-content: space-evenly;
+    transition: 1s ease;
+}
+.brand-prooduct-list{
+    /* border: 1px solid black; */
+     margin: 30px;
+     width: 20%; 
+     border-radius: 20px;
+     height: 300px;
+     box-shadow: -7px 12px 7px 12px rgb(81, 90, 81);
+     transition: 1s ease;
+}
+.brand-prooduct-list img{
+    height: 300px ;
+    width: 100%;
+    border-radius:20px ;
+}
+.brand-prooduct-list :hover{
+    transition: 1s ease;
+    transform: scale(1.02);
+    transform: translateY(-20px);
+}
+.box4{
+    /* border: 1px solid black; */
+    height: 150px;
+    margin-top: 130px;
+    
+    /* text-align: center; */
+}
+.box4 h2{
+    color: rgb(33, 88, 70);
+    font-weight: 700;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.box4 p{
+    color: rgb(121, 117, 117);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+.brand-product-list1{
+    /* border: 1px solid black; */
+    margin-top: -30px;
+    display: flex;
+    height: 430px;
+    justify-content: space-evenly;
+}
+.brand-product-container1{
+    /* border: 1px solid black; */
+    height: 150px;
+    width: 700px;
+    margin-top: 80px;
+}
+.brand-product-container1 h2{
+    color: #72062c;
+    font-weight: 800;
+}
+.footer {
+    background-color: #111;
+    color: white;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.brand-product-container1 p{
+    color: #575252;
+    font-weight: 600;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.box5{
+    /* border: 1px solid black; */
+    height: 350px;
+    width: 25%;
+    border-radius: 30px;
+    box-shadow: 10px 5px 8px 10px rgb(59, 3, 59);
+    transition: 1s ease;
+}
+.box5 :hover{
+    transition: 1s ease;
+    transform: scale(1.02);
+    transform: translateY(-20px);
+}
+.box5 img{
+        height: 350px;
+    border-radius: 30px;
+    width: 100%;
+}
+.brand-product-container{
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: space-evenly;
+    height: 400px;
+}
+.brand-product-list2{
+    /* border: 1px solid black; */
+    border-radius: 20px;
+    height: 350px;
+    width: 22%;
+    margin: 10px;
+    box-shadow: -10px 8px 5px 10px peru;
+    transition: 1s ease;
+}
+.brand-product-list2 :hover{
+     transition: 1s ease;
+     transform: scale(1.02);
+     transform: translateY(-20px);
+}
+.brand-product-list2 img{
+    height: 350px;
+    width: 100%;
+    border-radius: 20px;
+}
+.box6{
+    /* border: 1px solid black; */
+    height: 250px;
+    margin-top: 30px;
+}
+.box6 h2{
+    color: #72062c;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 700;
+}
+.box6 p{
+    color: gray;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+.box6 strong{
+    margin-top: 100px;
+}
+.box6 button{
+    width: 100px;
+    height: 40px;
+    border-radius: 40px;
+    margin-top: 160px;
+    /* text-align: right; */
+    border-style: none;
+    box-shadow: 2px 3px 5px 2px rgb(224, 202, 129);
+    transition: 1s ease;
+    cursor: pointer;
+}
+.box6 button :hover{
+    transition: 1s ease;
+    transform: scale(1.02); 
+    transform: translateX(20px);
+    
+}
+.box6 a{
+    color: white;
+}
+.strong{
+    margin-left: 90px;
+    color: #575252;
+}
+.btn{
+    margin-left: 70px;
+    margin-top: 20px;
+    background-color: rgb(214, 191, 114);
+}
+.btn:hover{
+    background-color:rgb(158, 132, 44) ;
+}
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer h2, .footer h3 {
+    margin-bottom: 10px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+    text-decoration: none;
+    color: #ddd;
+}
+
+.footer-links ul li a:hover {
+    color: #f4a6c1;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    border-top: 1px solid #444;
+    padding-top: 10px;
+}
+
+
+

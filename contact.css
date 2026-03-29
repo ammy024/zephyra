@@ -1,0 +1,196 @@
+.box1{
+    border: 1px solid black;
+    width: 120px;
+}
+.box2{
+    border: 3px solid black;
+    margin: 5px;
+}
+
+.box3{
+    border: 1px dotted black;
+    margin: 5px;
+    text-align: center;
+}
+.text1{
+    color: rgb(56, 199, 255);
+}
+body{   
+    padding: 0;
+    margin: 0;
+}
+.nav-list{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+
+.nav-list li{
+    list-style: none;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    
+    padding: 10px 0px;
+    box-shadow: 5px 5px 5px 2px  rgb(199, 199, 199);
+}
+.nav-action-item input{
+    height: 30px;
+    width: 300px;
+    text-align: center;
+    border-radius: 10px;
+}
+a{
+    text-decoration: none;
+}
+
+.contact-container{
+    /* border: 1px solid black; */
+    height: 80vh;
+    margin: 20px;
+    border-radius: 3px;
+    box-shadow: 2px 5px 3px 6px rgb(192, 190, 190);
+}
+.contact-list{
+    /* border: 1px solid black; */
+    height: 450px;
+    margin: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+.box4{
+    /* border: 1px solid black; */
+    height: 400px;
+    width: 500px;
+    margin: 30px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    background-color: rgb(236, 129, 165);
+    box-shadow: -2px 3px 5px 2px rgb(148, 147, 147);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    /* text-align: center; */
+}
+.box4 h1{
+    text-align: left;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(60, 62, 63);
+}
+.box4 label{
+    font-size: 20px;
+    margin-left: 20px;
+}
+.box4 input{
+    width: 65%;
+    height: 50px;
+    background-color: rgb(207, 203, 203);
+    opacity: 0.9;
+    margin-left: 20px;
+    border-radius: 10px;
+    border-style: none;
+}
+.box5{
+    /* border: 1px solid black; */
+    height: 350px;
+    width: 500px;
+    margin: 30px;
+    padding: 25px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    margin-right: 50px;
+    background-color: rgb(236, 129, 165);
+    box-shadow: 3px 3px 5px 1px rgb(187, 182, 182);
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+.message1{
+    width: 65%;
+    height: 500px;
+    padding: 40px 120px;
+}
+.box5 label{
+    font-size: 20px;
+    /* margin-left: 5px; */
+    margin-top: 20px;
+}
+.box5 input{
+      width: 35%;
+    height: 50px;
+    background-color: rgb(207, 203, 203);
+    opacity: 0.9;
+    border-radius: 10px;
+    margin-left: 20px;
+    border-style: none;
+}
+.name{
+    margin-left: 10px;
+    margin-top: 20px;
+}
+.message{
+    margin-left: 10px;
+}
+.email{
+    margin-left: 130px;
+}
+.email-container{
+    margin-left: 0px;
+}
+.message{
+    width: 100%;
+    height: 100px;
+}
+.box5 button  {
+    width: 83%;
+    height: 50px;
+    border-radius: 10px;
+    text-align: center;
+    justify-content: center;
+    margin-left: 30px;
+    margin-top: 30px;
+    border-style: none;
+    background: black;
+    color: white;
+    box-shadow: 2px 5px 3px 2px;
+}
+.footer{
+    background-color: rgb(116, 106, 106);
+    
+}
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer h2, .footer h3 {
+    margin-bottom: 10px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+    text-decoration: none;
+    color: #ddd;
+}
+
+.footer-links ul li a:hover {
+    color: #f4a6c1;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    border-top: 1px solid #424040;
+    padding-top: 10px;
+}
+
+
+
